@@ -1,0 +1,10 @@
+{
+  "name": "SafeBus AI",
+  "short_name": "SafeBus",
+  "description": "Intelligent school bus safety, monitoring, and parent protection app.",
+  "start_url": "/parent",
+  "display": "standalone",
+  "background_color": "#070B14",
+  "theme_color": "#1D4ED8",
+  "icons": []
+}
